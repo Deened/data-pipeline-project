@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: transactions_clean
+    columns:
+      - name: transaction_id
+        tests:
+          - not_null
+          - unique
+
+      - name: amount
+        tests:
+          - not_null
+
+      - name: user_id
+        tests:
+          - not_null
